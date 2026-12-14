@@ -1,57 +1,113 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Política de privacidade da Harpa Cristã</title>
-  <style>
-    :root { color-scheme: light dark; font: 100%/1.65 system-ui, sans-serif }
-    body { max-width: 46rem; margin: auto; padding: 2rem 1.25rem 4rem }
-    h1, h2, h3 { line-height: 1.25 }
-    h2 { margin-top: 2rem }
-    a { text-underline-offset: .17em }
-  </style>
-</head>
-<body>
-<main>
-  <h1>Política de privacidade da Harpa Cristã</h1>
-  <p>Aplicativo Android <code>com.harpacrista.hinos</code>. Atualizada em 14 de dezembro de 2026.</p>
-  <p><a href="#english" lang="en">Read this policy in English</a></p>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#132b40">
+    <meta name="description" content="Saiba como a Harpa Cristã cuida dos dados do aplicativo e como gerenciar suas escolhas de privacidade.">
+    <title>Política de privacidade | Harpa Cristã</title>
+    <link rel="icon" href="assets/harpa-crista.webp" type="image/webp">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body id="topo">
+    <a class="skip" href="#politica">Ir para a política de privacidade</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="#topo">
+        <img src="assets/harpa-crista.webp" width="34" height="34" alt="">
+        Harpa Cristã
+        </a>
+        <a class="language-link" href="#english" lang="en" aria-label="Read this policy in English">English <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
 
-  <h2>Dados que ficam no dispositivo</h2>
-  <p>O aplicativo funciona sem cadastro. Favoritos, tema, tamanho da letra, rotação dos versículos e histórico de frequência de anúncios são guardados no dispositivo para manter suas preferências e limitar a repetição de anúncios. O app não envia esses registros locais aos seus servidores. Ao tocar em “Copiar letra”, o texto do hino é colocado na área de transferência do dispositivo.</p>
+    <main class="shell" id="politica">
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero-copy">
+          <h1 id="titulo">Política de<br class="hero-break"> privacidade</h1>
+          <p>Saiba quais dados a Harpa Cristã usa e como gerenciar suas escolhas no aplicativo.</p>
+          <p class="updated">Atualizada em <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <img src="assets/harpa-crista.webp" width="224" height="224" alt="">
+        </div>
+      </section>
 
-  <h2>Serviços usados pelo app</h2>
-  <ul>
-    <li><strong>Google AdMob e User Messaging Platform (UMP).</strong> O Google verifica a região aplicável, apresenta e guarda escolhas de privacidade e, quando a plataforma autoriza a solicitação, fornece anúncios. O SDK pode tratar e compartilhar endereço IP, localização aproximada inferida pelo IP, identificadores do dispositivo e de publicidade, interações com o app ou os anúncios e informações de diagnóstico, como falhas e desempenho. Esses dados podem ser utilizados para veiculação, medição, personalização conforme suas escolhas e prevenção de fraude. <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa dados de apps parceiros</a>.</li>
-    <li><strong>Firebase Remote Config.</strong> O aplicativo consulta o Firebase para receber configurações, como a frequência dos anúncios. O serviço usa um identificador da instalação para fornecer essa configuração. O app não usa o Firebase Analytics ou o Crashlytics. <a href="https://firebase.google.com/support/privacy?hl=pt-br">Privacidade no Firebase</a>.</li>
-    <li><strong>Internet Archive.</strong> Ao reproduzir um hino, o app solicita o arquivo de áudio diretamente ao Internet Archive. O serviço recebe a solicitação, incluindo o IP e o arquivo solicitado, para entregar o áudio e operar o serviço de acordo com sua política. As letras e os versículos ficam incluídos no aplicativo. <a href="https://archive.org/about/terms.php">Termos e privacidade do Internet Archive</a>.</li>
-  </ul>
+      <div class="layout">
+        <aside class="sidebar">
+          <nav class="contents" aria-label="Nesta página">
+            <h2>Nesta página</h2>
+            <a href="#dados">Dados no dispositivo</a>
+            <a href="#servicos">Serviços do app</a>
+            <a href="#escolhas">Escolhas e exclusão</a>
+            <a href="#contato">Contato</a>
+          </nav>
+        </aside>
 
-  <h2>Suas escolhas e a exclusão de dados</h2>
-  <p>Abra <strong>Preferências de leitura → Opções de privacidade dos anúncios</strong> quando essa opção estiver disponível na sua região. Por ali você pode rever ou retirar seu consentimento e, nos estados dos EUA atendidos pelo serviço, recusar a venda ou o compartilhamento de dados para publicidade conforme as opções apresentadas pelo Google. Você também pode gerenciar o identificador de publicidade nas configurações do Android.</p>
-  <p>As conexões do aplicativo com os serviços listados usam HTTPS. O app mantém os registros locais enquanto permanecerem no armazenamento do aparelho. Para apagá-los, use a opção de limpar os dados do aplicativo nas configurações do Android ou desinstale o app. O Google e o Internet Archive tratam e conservam os dados que recebem de acordo com suas políticas, vinculadas acima.</p>
+        <div class="policy">
+          <p class="package">Aplicativo Android <code>com.harpacrista.hinos</code></p>
+          <section class="policy-card" id="dados">
+            <h2>Dados que ficam no dispositivo</h2>
+            <p>O aplicativo funciona sem cadastro. Favoritos, tema, tamanho da letra, rotação dos versículos e histórico de frequência de anúncios são guardados no dispositivo para manter suas preferências e limitar a repetição de anúncios. O app não envia esses registros locais aos seus servidores. Ao tocar em “Copiar letra”, o texto do hino é colocado na área de transferência do dispositivo.</p>
+          </section>
+          <section class="policy-card" id="servicos">
+            <h2>Serviços usados pelo app</h2>
+            <ul class="services">
+              <li><strong>Google AdMob e User Messaging Platform (UMP).</strong> O Google verifica a região aplicável, apresenta e guarda escolhas de privacidade e, quando a plataforma autoriza a solicitação, fornece anúncios. O SDK pode tratar e compartilhar endereço IP, localização aproximada inferida pelo IP, identificadores do dispositivo e de publicidade, interações com o app ou os anúncios e informações de diagnóstico, como falhas e desempenho. Esses dados podem ser utilizados para veiculação, medição, personalização conforme suas escolhas e prevenção de fraude. <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa dados de apps parceiros</a>.</li>
+              <li><strong>Firebase Remote Config.</strong> O aplicativo consulta o Firebase para receber configurações, como a frequência dos anúncios. O serviço usa um identificador da instalação para fornecer essa configuração. O app não usa o Firebase Analytics ou o Crashlytics. <a href="https://firebase.google.com/support/privacy?hl=pt-br">Privacidade no Firebase</a>.</li>
+              <li><strong>Internet Archive.</strong> Ao reproduzir um hino, o app solicita o arquivo de áudio diretamente ao Internet Archive. O serviço recebe a solicitação, incluindo o IP e o arquivo solicitado, para entregar o áudio e operar o serviço de acordo com sua política. As letras e os versículos ficam incluídos no aplicativo. <a href="https://archive.org/about/terms.php">Termos e privacidade do Internet Archive</a>.</li>
+            </ul>
+          </section>
+          <section class="policy-card" id="escolhas">
+            <h2>Suas escolhas e a exclusão de dados</h2>
+            <p>Abra <strong>Preferências de leitura → Opções de privacidade dos anúncios</strong> quando essa opção estiver disponível na sua região. Por ali você pode rever ou retirar seu consentimento e, nos estados dos EUA atendidos pelo serviço, recusar a venda ou o compartilhamento de dados para publicidade conforme as opções apresentadas pelo Google. Você também pode gerenciar o identificador de publicidade nas configurações do Android.</p>
+            <p>As conexões do aplicativo com os serviços listados usam HTTPS. O app mantém os registros locais enquanto permanecerem no armazenamento do aparelho. Para apagá-los, use a opção de limpar os dados do aplicativo nas configurações do Android ou desinstale o app. O Google e o Internet Archive tratam e conservam os dados que recebem de acordo com suas políticas, vinculadas acima.</p>
+          </section>
+          <section class="policy-card" id="contato">
+            <h2>Contato</h2>
+            <p>Para dúvidas, pedidos de acesso, correção ou exclusão, use o <a href="https://github.com/LucasSoares368/harpa-crista-privacidade/issues/new">canal de privacidade da Harpa Cristã</a>. O formulário é público. Escreva apenas que deseja atendimento em particular, sem incluir informações pessoais no chamado.</p>
+          </section>
 
-  <h2>Contato</h2>
-  <p>Para dúvidas, pedidos de acesso, correção ou exclusão, use o <a href="https://github.com/LucasSoares368/harpa-crista-privacidade/issues/new">canal de privacidade da Harpa Cristã</a>. O formulário é público. Escreva apenas que deseja atendimento em particular, sem incluir informações pessoais no chamado.</p>
+          <section class="translation" id="english" lang="en" aria-labelledby="english-title">
+            <div class="translation-heading">
+              <h2 id="english-title">Privacy policy for Harpa Cristã</h2>
+              <a class="back-link" href="#politica" lang="pt-BR">Voltar ao português ↑</a>
+              <p class="package">Android app <code>com.harpacrista.hinos</code>. Updated <time datetime="2026-12-14">December 14, 2026</time>.</p>
+            </div>
+            <section class="policy-card" id="device">
+              <h3>Data on your device</h3>
+              <p>The app works without an account. Favorites, theme, text size, Bible verse rotation and ad frequency history stay on your device to save your preferences and limit repeat ads. The app does not send these local records to its own servers. Copying lyrics places the selected hymn text on your device clipboard.</p>
+            </section>
+            <section class="policy-card" id="services">
+              <h3>Third-party services</h3>
+              <ul class="services">
+                <li><strong>Google AdMob and User Messaging Platform (UMP).</strong> Google checks the applicable region, presents and stores privacy choices, and serves ads when its platform permits ad requests. Its SDK may process and share IP addresses, approximate location inferred from IP, device and advertising identifiers, app or ad interactions, and diagnostics such as crashes and performance. These may be used for ad delivery, measurement, personalization according to your choices, and fraud prevention. <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses data from partner apps</a>.</li>
+                <li><strong>Firebase Remote Config.</strong> The app fetches settings such as ad frequency from Firebase, which uses an installation identifier to deliver configuration. The app does not use Firebase Analytics or Crashlytics. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
+                <li><strong>Internet Archive.</strong> When you play a hymn, the app requests the audio directly from Internet Archive. The service receives the request, including the IP address and requested file, to deliver the audio and operate its service under its own policy. Lyrics and Bible verses are bundled in the app. <a href="https://archive.org/about/terms.php">Internet Archive terms and privacy</a>.</li>
+              </ul>
+            </section>
+            <section class="policy-card" id="choices">
+              <h3>Your choices and data deletion</h3>
+              <p>If available in your region, open <strong>Preferências de leitura → Opções de privacidade dos anúncios</strong> (Reading preferences → Ad privacy options) to review or withdraw consent. In supported U.S. states, you can use the options provided by Google to opt out of the sale or sharing of personal information for advertising. You can also manage your advertising ID in Android settings.</p>
+              <p>The app connects to the services listed above over HTTPS. Locally stored records remain until you clear app data in Android settings or uninstall the app. Google and Internet Archive process and retain data they receive under their linked policies.</p>
+            </section>
+            <section class="policy-card" id="contact">
+              <h3>Contact</h3>
+              <p>For questions or requests for access, correction or deletion, use the <a href="https://github.com/LucasSoares368/harpa-crista-privacidade/issues/new">Harpa Cristã privacy contact</a>. The form is public. Ask for a private follow-up without including personal details in your request.</p>
+            </section>
+          </section>
+        </div>
+      </div>
+    </main>
 
-  <section id="english" lang="en">
-    <h2>Privacy policy for Harpa Cristã</h2>
-    <p>Android app <code>com.harpacrista.hinos</code>. Updated December 14, 2026.</p>
-    <h3>Data on your device</h3>
-    <p>The app works without an account. Favorites, theme, text size, Bible verse rotation and ad frequency history stay on your device to save your preferences and limit repeat ads. The app does not send these local records to its own servers. Copying lyrics places the selected hymn text on your device clipboard.</p>
-    <h3>Third-party services</h3>
-    <ul>
-      <li><strong>Google AdMob and User Messaging Platform (UMP).</strong> Google checks the applicable region, presents and stores privacy choices, and serves ads when its platform permits ad requests. Its SDK may process and share IP addresses, approximate location inferred from IP, device and advertising identifiers, app or ad interactions, and diagnostics such as crashes and performance. These may be used for ad delivery, measurement, personalization according to your choices, and fraud prevention. <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses data from partner apps</a>.</li>
-      <li><strong>Firebase Remote Config.</strong> The app fetches settings such as ad frequency from Firebase, which uses an installation identifier to deliver configuration. The app does not use Firebase Analytics or Crashlytics. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
-      <li><strong>Internet Archive.</strong> When you play a hymn, the app requests the audio directly from Internet Archive. The service receives the request, including the IP address and requested file, to deliver the audio and operate its service under its own policy. Lyrics and Bible verses are bundled in the app. <a href="https://archive.org/about/terms.php">Internet Archive terms and privacy</a>.</li>
-    </ul>
-    <h3>Your choices and data deletion</h3>
-    <p>If available in your region, open <strong>Preferências de leitura → Opções de privacidade dos anúncios</strong> (Reading preferences → Ad privacy options) to review or withdraw consent. In supported U.S. states, you can use the options provided by Google to opt out of the sale or sharing of personal information for advertising. You can also manage your advertising ID in Android settings.</p>
-    <p>The app connects to the services listed above over HTTPS. Locally stored records remain until you clear app data in Android settings or uninstall the app. Google and Internet Archive process and retain data they receive under their linked policies.</p>
-    <h3>Contact</h3>
-    <p>For questions or requests for access, correction or deletion, use the <a href="https://github.com/LucasSoares368/harpa-crista-privacidade/issues/new">Harpa Cristã privacy contact</a>. The form is public. Ask for a private follow-up without including personal details in your request.</p>
-  </section>
-</main>
-</body>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="wordmark" href="#topo">
+        <img src="assets/harpa-crista.webp" width="28" height="28" alt="">
+        Harpa Cristã
+        </a>
+        <a class="back-link" href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+  </body>
 </html>
